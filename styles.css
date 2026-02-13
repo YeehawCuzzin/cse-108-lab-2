@@ -1,0 +1,173 @@
+/* ============================= */
+/* Meme Central - External CSS   */
+/* CSE 108 Lab 2                */
+/* ============================= */
+
+
+/* ---------- Page Styling ---------- */
+/* background color, text color, font, font size, margins/padding */
+
+body {
+    background-color: #121212; /* dark background */
+    color: #f1f1f1; /* light text */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Main centered container */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 0 auto; /* centers content */
+    padding: 20px;
+}
+
+
+/* ---------- Headings ---------- */
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 25px;
+}
+
+
+/* ---------- Paragraphs ---------- */
+
+p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+
+/* ================================================= */
+/* NAVIGATION BAR (styled list requirement as well)  */
+/* ================================================= */
+
+.navbar {
+    background-color: #1f1f1f;
+    padding: 12px 0;
+    border-bottom: 2px solid #333;
+}
+
+    .navbar ul {
+        list-style-type: none; /* removes bullets */
+        margin: 0;
+        padding: 0;
+        text-align: center;
+    }
+
+    /* horizontal menu */
+    .navbar li {
+        display: inline;
+        margin: 0 12px;
+    }
+
+    .navbar a {
+        color: #4fc3f7;
+        text-decoration: none;
+        font-weight: bold;
+        padding: 8px 10px;
+    }
+
+        .navbar a:hover {
+            background-color: #333;
+            border-radius: 6px;
+        }
+
+
+/* ---------- Images ---------- */
+
+.hero-image {
+    display: block;
+    width: 100%;
+    max-height: 350px;
+    margin: 20px 0;
+    border: 3px solid #333;
+    border-radius: 10px;
+}
+
+.inline-image {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 15px auto;
+    border: 3px solid #333;
+    border-radius: 10px;
+}
+
+
+/* ================================================= */
+/* STYLED LIST (Lab requirement #4)                  */
+/* ================================================= */
+
+.checklist {
+    background-color: #1e1e1e;
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+    .checklist li {
+        margin: 8px 0;
+    }
+
+
+/* ================================================= */
+/* TABLE STYLING (Lab requirement #3)                */
+/* ================================================= */
+
+.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+    .spec-table th,
+    .spec-table td {
+        border: 2px solid #333;
+        padding: 10px;
+        text-align: left;
+    }
+
+    .spec-table th {
+        background-color: #2a2a2a;
+    }
+
+
+/* ---------- Video ---------- */
+
+.video-box {
+    margin: 20px 0;
+    padding: 15px;
+    border: 2px solid #333;
+    border-radius: 10px;
+    background-color: #1e1e1e;
+}
+
+video {
+    width: 100%;
+    max-width: 800px;
+    display: block;
+    margin: 0 auto;
+}
+
+
+/* ---------- Small extras for polish ---------- */
+
+a {
+    transition: 0.2s;
+}
+
+img {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
